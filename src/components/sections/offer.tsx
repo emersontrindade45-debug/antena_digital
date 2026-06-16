@@ -6,7 +6,7 @@ import { CtaButton } from "@/components/cta-button";
 
 // Valores de exemplo — ajuste com os preços reais via .env ou direto aqui.
 const PRICE_ORIGINAL = process.env.NEXT_PUBLIC_PRICE_ORIGINAL ?? "197";
-const PRICE = process.env.NEXT_PUBLIC_PRICE ?? "97";
+const PRICE = process.env.NEXT_PUBLIC_PRICE ?? "99,80";
 
 const included = [
   "Antena Digital HDTV 3.5 DBI (interna e externa)",

@@ -46,10 +46,11 @@ export function checkoutHref(): string {
   }
 }
 
-export function whatsappHref(): string {
-  const message = encodeURIComponent(
-    "Olá! Quero saber mais sobre a Antena Digital."
-  );
+export function whatsappHref(visitorPhone?: string): string {
+  const text = visitorPhone
+    ? `Olá quero saber mais. Meu WhatsApp: ${visitorPhone}`
+    : "Olá! Quero saber mais sobre a Antena Digital.";
+  const message = encodeURIComponent(text);
   return WHATSAPP_NUMBER
     ? `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`
     : "#oferta";
